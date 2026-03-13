@@ -1,0 +1,5 @@
+{
+  "firebase_db_url": "https://astube-asdeveloper-default-rtdb.firebaseio.com",
+  "port": 5000,
+  "cache_hours": 5
+}

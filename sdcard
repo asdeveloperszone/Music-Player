@@ -1,0 +1,11 @@
+15:13:48 [INFO] yt-dlp: /data/data/com.termux/files/usr/bin/yt-dlp
+15:13:48 [INFO] 🚀 ASTUBE v2.2 on port 5000
+ * Serving Flask app 'server'
+ * Debug mode: off
+15:13:48 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.162.178.236:5000
+15:13:48 [INFO] [33mPress CTRL+C to quit[0m
+15:13:49 [INFO] 127.0.0.1 - - [12/Mar/2026 15:13:49] "GET /health HTTP/1.1" 200 -
+15:14:34 [INFO] 127.0.0.1 - - [12/Mar/2026 15:14:34] "GET /health HTTP/1.1" 200 -
